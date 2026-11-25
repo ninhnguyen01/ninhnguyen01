@@ -101,30 +101,36 @@ In this situation, if you haven’t designed the app’s implementation for ease
   <h3>Nage-Waza Example:</h3>
   <table>
     <tr>
-      <th>seoi-nage</th>
-      <th>(shoulder throw)</th>
+      <th>Hiza-Guruma </th>
+      <th>(knee wheel)</th>
+      <th>(Gokyu - Green Belt)</th>
     </tr>
     <tr>
-      <th>tai-otoshi</th>
-      <th>(body drop)</th>
+      <th>Ko-Soto-Gari </th>
+      <th>(small outer reap)</th>
+      <th>(Yonkyu - Blue Belt)</th>
     </tr>
     <tr>
-      <th>okuri-ashi-harai</th>
-      <th>(foot sweep)</th>
-    </tr>
-    <tr>
-      <th>tomoe-nage</th>
+      <th>Tomoe-Nage</th>
       <th>(circular throw)</th>
+      <th>(Sankyu - Brown Belt)</th>
     </tr>
     <tr>
-      <th>yoko-guruma</th>
+      <th>Tani-Otoshi </th>
+      <th>(valley drop)</th>
+      <th>(Nikyu - Brown Belt)</th>
+    </tr>
+    <tr>
+      <th>Yoko-Guruma</th>
       <th>(side wheel)</th>
+      <th>(Ikkyu - Brown Belt)</th>
+    </tr>
+    <tr>
+      <th>Nage-No-Kata</th>
+      <th>(The form of throwing techniques - Te-waza, Koshi-waza, Ashi-waza, Ma-sutemi-waza, Yoko-sutemi-waza)</th>
+      <th>(Shodan [1st rank] - Black Belt)</th>
     </tr>
   </table>
-  <span><img src="/asset/WJD-2024.jpg" alt="World Judo Day 2024" height="400" width="400">
-  <img src="/asset/WJD-2026.jpg" alt="World Judo Day 2026" height="400" width="400"></span>
-  <h4>Scan the QR code or enter the website name.</h4>
-  <img src="/asset/judo.png" alt="Judo QR code" height="200" width="200">
   <h3>Website: judo1882.pages.dev</h3>
   
 </body>
