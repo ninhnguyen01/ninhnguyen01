@@ -6,9 +6,9 @@
   <p>Korean society has traditionally been centered around the family, and even today the family connection is still the most important. As a result, a Korean's loyalty is first and foremost to his immediate family and then to other relatives...<b>The family system requires a strong sense of duty and obligation in its members. These obligations are deep and continuing, involving financial as well as moral support. The family name and welfare are more important than individual wants or needs.</b> Even today many Koreans make personal sacrifices for the good of the family...The Korean home provides love, comfort, trust and, despite changing social conditions, true security...</p>
   <hr>
   <h3>How One Should Strive to Live:</h3>
-  <h3>"The men who wore these armor were a caste of ancient warriors...They were fearless and loyal, and lived by a sacred code. Where others embraced greed and deception, as samurai, you will only honor and sacrifice..." - Taurin (Into the Badlands)</h3>
-  <h3>Samurai Example: Sid Hatfield (Matewan’s chief of police)</h3>
-  <p><b>Born in Pike County, Kentucky, Sid worked as a blacksmith and a coal miner before enlisting to serve in World War I</b>. Having the reputation of a rough-living man, some citizens were surprised when <b>Mayor Cabel Testerman named him Matewan’s chief of police. But he and Testerman shared an unyielding commitment to the miners’ right to organize. Both men would put their lives on the line for that belief. "He was a man of action...Sid became the miner’s hero...</b>As they climbed the courthouse steps, they were met by several Baldwin-Felts agents who shot and killed the two men...<b>Sid Hatfield’s name became forever enshrined in West Virginia history as a true miners’ friend when so few were to be found."</b><br><br>Source: West Virginia Mine Wars Museum, 401 Mate Street, Matewan, WV, 25678, United States</p>
+  <p>"The men who wore these armor were a caste of ancient warriors...They were fearless and loyal, and lived by a sacred code. <b>Where others embraced greed and deception, as samurai, you will only honor and sacrifice...</b>" - Taurin (Into the Badlands)</p>
+  <p><b>Samurai Example: Sid Hatfield (Matewan’s chief of police)</b></p>
+  <p><b>Born in Pike County, Kentucky, Sid worked as a blacksmith and a coal miner before enlisting to serve in World War I</b>. Having the reputation of a rough-living man, some citizens were surprised when <b>Mayor Cabel Testerman named him Matewan’s chief of police.</b> But <b>he and Testerman shared an unyielding commitment to the miners’ right to organize. Both men would put their lives on the line for that belief. "He was a man of action...Sid became the miner’s hero...</b>As they climbed the courthouse steps, they were met by several Baldwin-Felts agents who shot and killed the two men...<b>Sid Hatfield’s name became forever enshrined in West Virginia history as a true miners’ friend when so few were to be found."</b><br><br>Source: West Virginia Mine Wars Museum, 401 Mate Street, Matewan, WV, 25678, United States</p>
 </head>
 
 <hr>
@@ -61,14 +61,6 @@ In this situation, if you haven’t designed the app’s implementation for ease
         <th>Interpreted</th>
       </tr>
       <tr>
-        <th>Lisp</th>
-        <th>Intermediate language</th>
-      </tr>
-      <tr>
-        <th>Perl</th>
-        <th>Interpreted</th>
-      </tr>
-      <tr>
         <th>PHP</th>
         <th>Interpreted</th>
       </tr>
@@ -77,14 +69,9 @@ In this situation, if you haven’t designed the app’s implementation for ease
         <th>Interpreted</th>
       </tr>
       <tr>
-        <th>Ruby</th>
-        <th>Interpreted</th>
-      </tr>
-      <tr>
         <th>Rust</th>
         <th>Compiled</th>
       </tr>
-      <tr>
     </tbody>
   </table>
 
