@@ -75,6 +75,39 @@ In this situation, if you haven’t designed the app’s implementation for ease
     </tbody>
   </table>
 
+  <h3>Technology Project Failures Example:</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Definition Problems:</th>
+        <th>Scope Problems:</th>
+        <th>Management Problems:</th>
+        <th>Talent Problems:</th>
+        <th>Support Problems:</th>
+        <th>Culture Problems:</th>
+      </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <th>Weak Business Case</th>
+      <th>Poor Requirements Management</th>
+      <th>Poor Project Management</th>
+      <th>Inadequate Internal Talent Pool (Example: Skeleton Crew)</th>
+      <th>Weak Support from Sponsors and Stakeholders</th>
+      <th>Office Politics</th>
+    </tr>
+    <tr>
+      <th>Unclear Objectives</th>
+      <th>Unclear Requirements Definitions</th>
+      <th>Poor Communications</th>
+      <th>Lack of Extended Talent Pool (Example: Refusal to hire more people to reduce workload and increase productivity)</th>
+      <th>Weak Corporate Tech Leadership</th>
+      <th>Weak Tech Culture</th>
+    </tr>
+    </tbody>
+  </table>
+  <hr>
+  
   <h3>Non-Engineering MBA Leadership Danger (Boeing Example):</h3>
   <p>The cost of reputational damage<br>
   When we discuss the Boeing cases in my classes at Harvard Business School, I ask participants, <b>“Are Boeing’s problems caused by individual leadership failures or a flawed culture?” The answer “both” eventually emerges.</b> It was the actions of Condit and Stonecipher that turned Boeing’s culture from excellence in aviation design, quality, and safety into emphasizing short-term profit and distributing cash to shareholders via stock buybacks. McNerney compounded the problem through his decision to launch a quick fix to the 737 rather than design a new airplane. Muilenburg was left with the flawed aircraft, but failed to ground the planes after the first crash and pinpoint the root cause of the failure. <b>The Boeing board, which is composed of exceptional individuals, failed to preserve Boeing’s culture and reputation.</b></p>
